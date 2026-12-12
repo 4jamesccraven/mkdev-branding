@@ -1,0 +1,46 @@
+{
+  "nodes": {
+    "mkdev": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796792776,
+        "narHash": "sha256-AOe49tMGbL+DG1EYYU7Z4ZPgB4DLUgUXADgVxy9Xg8Y=",
+        "owner": "4jamesccraven",
+        "repo": "mkdev",
+        "rev": "219ee8032f207eacf20bb048a9a789e4759a9448",
+        "type": "github"
+      },
+      "original": {
+        "owner": "4jamesccraven",
+        "ref": "next",
+        "repo": "mkdev",
+        "type": "github"
+      }
+    },
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1796878850,
+        "narHash": "sha256-qDlAwzbyYrbYm/PIKYPlpLKOV+fi2da5fuK0QT/69SM=",
+        "rev": "aa994752b26810444f71141fd14eb427c0748824",
+        "type": "tarball",
+        "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1139721.aa994752b268/nixexprs.tar.xz"
+      },
+      "original": {
+        "type": "tarball",
+        "url": "https://nixos.org/channels/nixpkgs-unstable/nixexprs.tar.xz"
+      }
+    },
+    "root": {
+      "inputs": {
+        "mkdev": "mkdev",
+        "nixpkgs": "nixpkgs"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
