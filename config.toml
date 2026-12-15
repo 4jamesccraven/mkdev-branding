@@ -1,0 +1,10 @@
+recipe_dir = "/home/jamescraven/.local/share/mkdev"
+vim = true
+
+[subs]
+year = "date +%Y"
+dir = "mk::dir"
+user = "whoami"
+name = "mk::name"
+month = "date +%m"
+day = "date +%d"
