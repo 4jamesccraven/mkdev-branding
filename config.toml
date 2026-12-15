@@ -4,7 +4,7 @@ vim = true
 [subs]
 year = "date +%Y"
 dir = "mk::dir"
-user = "whoami"
+user = "echo 'Alice'"
 name = "mk::name"
 month = "date +%m"
 day = "date +%d"
