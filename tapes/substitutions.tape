@@ -22,7 +22,6 @@ Show
 Type "# Before:" Ctrl+C
 Type "bat -pp '{{name}}.md'" Enter
 Sleep 3s
-Ctrl+L
 
 # Create the actual file...
 Type "mk evoke --name notes notes-recipe" Sleep 100ms Enter
